@@ -204,7 +204,7 @@ importers:
         version: 7.4.13(@types/node@26.6.10)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)
       caniuse-db:
         specifier: ^1.0.30001828
-        version: 1.0.30001828
+        version: 1.0.30001829
       choices.js:
         specifier: ^11.2.4
         version: 11.2.4
@@ -1690,8 +1690,8 @@ packages:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
 
-  caniuse-db@1.0.30001828:
-    resolution: {integrity: sha512-sTmC74+gNGHD0cc7Okb6s9NYG1MMGFDtbBaac/xGV+Y8KNfR0p+aUVO14OhtQ3Kp2Lhvpu+iVzmozmEKS1VYEw==}
+  caniuse-db@1.0.30001829:
+    resolution: {integrity: sha512-N26FSHg6+yTwEtnMR3R3JlA4YqfjF3v9mZWcHB/441MILyZH7jYa3wdv7s8J+sHGy7z8kCO3rwC067RmyFB+qA==}
 
   caniuse-lite@1.0.30001828:
     resolution: {integrity: sha512-7MWeT+3DlrpuDybTWHl4Zb1Z80Z1fLLnOXuBjDXebzDVcqnEWUlV8JcbASg8B8BhcW8QT2UiR1KAtzYFIZHZYA==}
@@ -5264,7 +5264,7 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
 
-  caniuse-db@1.0.30001828: {}
+  caniuse-db@1.0.30001829: {}
 
   caniuse-lite@1.0.30001828: {}
 
